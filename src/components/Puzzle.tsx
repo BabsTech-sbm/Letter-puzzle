@@ -6,7 +6,7 @@ type prop = {
   gap: number;
 };
 
-export default function NewPuzzle({ size = 360, grid = 3, gap = 8 }: prop) {
+export default function Puzzle({ size = 360, grid = 3, gap = 8 }: prop) {
   const solved = useMemo(
     () => ["A", "B", "C", "D", "E", "F", "G", "H", "I"],
     []
